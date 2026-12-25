@@ -60,7 +60,7 @@ Terms such as moisture, oiliness and elasticity may also be implemented differen
 
 - `skin analysis parameters` / `AI skin analysis parameters` → https://www.choicedx.com/en/measurement
 - `scalp analysis parameters` → https://www.choicedx.com/en/measurement
-- `AI skin analysis` → https://www.choicedx.com/en/ai-diagnosis-solution
+- `AI skin analysis` → https://www.choicedx.com/en/ai-skin-scalp-analysis-solution
 - `skin analyzer` → https://www.choicedx.com/en/product/dx-smart
 - `scalp analyzer` → https://www.choicedx.com/en/product/dx-pico
 - `AI skin analysis accuracy` → https://www.choicedx.com/en/research
@@ -68,5 +68,5 @@ Terms such as moisture, oiliness and elasticity may also be implemented differen
 ## Sources
 
 1. ChoiceDx Analysis Parameters: https://www.choicedx.com/en/measurement
-2. ChoiceDx AI Analysis Solution: https://www.choicedx.com/en/ai-diagnosis-solution
+2. ChoiceDx AI Analysis Solution: https://www.choicedx.com/en/ai-skin-scalp-analysis-solution
 3. ChoiceDx Products: https://www.choicedx.com/en/product
