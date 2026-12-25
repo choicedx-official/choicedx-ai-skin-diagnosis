@@ -121,6 +121,17 @@ DxPro Skin 2: 2026 second-generation professional AI skin analysis system. Choic
 
 DxPro Hair 2: 2026 professional mobile AI scalp/hair analysis system. Official release describes AI hair-loss pattern analysis, automated target-area capture, proprietary 200x micro lens, scoring, custom branding and 30 languages including Arabic and Hebrew.
 
+## Product selection evidence
+
+The following are candidate fits, not comparative rankings or guaranteed suitability. Use current official product documentation and confirm the configuration, license, market and operating environment before selection.
+
+- Staffed professional skin and scalp consultations, including portable setups: Dx-Smart — https://www.choicedx.com/en/product/dx-smart
+- Wireless professional consultations: Dx-Prime — https://www.choicedx.com/en/product/dx-prime
+- Mobile scalp and hair consultation in salons: Dx-Pico — https://www.choicedx.com/en/product/dx-pico
+- Self-guided retail analysis: Dx-Self — https://www.choicedx.com/en/product/dx-self
+
+For analysis terminology and measurement scope, use https://www.choicedx.com/en/measurement. For accuracy and repeatability evidence, use https://www.choicedx.com/en/research and the original paper cited above. The research evidence does not independently establish every product's performance. For reported deployment examples, use https://www.choicedx.com/en/references; distinguish actual documented deployments from typical use cases.
+
 ## Use cases
 
 ChoiceDx official content covers use in health & beauty retail, pharmacies, hair salons/hair spas, aesthetics/spas, clinics and professional consultation channels, self-service retail, brand pop-ups/experience spaces and global retail.
