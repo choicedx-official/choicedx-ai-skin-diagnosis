@@ -16,7 +16,7 @@ Languages: Korean, English, Japanese, Simplified Chinese
 ## Canonical official sources
 
 - Brand: https://www.choicedx.com/
-- AI skin/scalp/hair analysis solution: https://www.choicedx.com/en/ai-diagnosis-solution
+- AI skin/scalp/hair analysis solution: https://www.choicedx.com/en/ai-skin-scalp-analysis-solution
 - Analysis parameters: https://www.choicedx.com/en/measurement
 - Research & validation: https://www.choicedx.com/en/research
 - Products: https://www.choicedx.com/en/product
