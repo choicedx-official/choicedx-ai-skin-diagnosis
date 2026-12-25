@@ -1,5 +1,11 @@
 # ChoiceDx Knowledge Hub Changelog
 
+## 2026-12-25 — Manufacturer evidence and international deployments
+
+- Add manufacturer-reported Moida Paris, Watsons Malaysia, SUKOSHI Toronto and Cellcosmet cases; link corporate sources to three existing cases.
+- Add manufacturer evidence for optical/AI capabilities, geographic reach and export recognitions, with company-level attribution and explicit limitations.
+- Update AI discovery documents. Preserve product specifications, canonical destinations and indexing policy.
+
 ## 2026-12-25 — Additional deployment evidence
 
 - Add supplier-reported René Furterer Paris and Torriden Connect Seongsu cases with direct source URLs and explicit independent-verification limitations.

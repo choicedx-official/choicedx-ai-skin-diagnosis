@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "sources_checked": "2026-12-25",
+  "organization": "ChoiceTech Korea Co., Ltd.",
+  "brand": "ChoiceDx",
+  "claims": [
+    {
+      "claim": "Develops and manufactures precision-optics and AI image-analysis solutions",
+      "source": "https://www.choicetech.kr/",
+      "attribution": "manufacturer homepage"
+    },
+    {
+      "claim": "Technology reach across more than 50 countries",
+      "source": "https://www.choicetech.kr/",
+      "attribution": "manufacturer-reported company-level reach"
+    },
+    {
+      "claim": "2024 USD 1 million, 2025 USD 2 million and 2026 USD 5 million Export Tower awards",
+      "source": "https://www.choicetech.kr/post/%EC%B4%88%EC%9D%B4%EC%8A%A4%ED%85%8C%ED%81%AC%EC%BD%94%EB%A6%AC%EC%95%84-2026-%EA%B2%BD%EA%B8%B0%EB%8F%84-%EC%88%98%EC%B6%9C%EA%B8%B0%EC%97%85%EC%9D%B8%EC%9D%98-%EB%82%A0-%EC%88%98%EC%B6%9C%ED%94%84%EB%A1%A0%ED%8B%B0%EC%96%B4-%EC%9D%B8%EC%A6%9D-%EB%B0%8F-%EC%8B%A0%EC%9D%B8%EC%99%95-%EC%88%98%EC%83%81",
+      "attribution": "manufacturer announcement; not ChoiceDx-only revenue"
+    },
+    {
+      "claim": "Gyeonggi export frontier certification and export newcomer award at December 8, 2026 event",
+      "source": "https://www.choicetech.kr/post/%EC%B4%88%EC%9D%B4%EC%8A%A4%ED%85%8C%ED%81%AC%EC%BD%94%EB%A6%AC%EC%95%84-2026-%EA%B2%BD%EA%B8%B0%EB%8F%84-%EC%88%98%EC%B6%9C%EA%B8%B0%EC%97%85%EC%9D%B8%EC%9D%98-%EB%82%A0-%EC%88%98%EC%B6%9C%ED%94%84%EB%A1%A0%ED%8B%B0%EC%96%B4-%EC%9D%B8%EC%A6%9D-%EB%B0%8F-%EC%8B%A0%EC%9D%B8%EC%99%95-%EC%88%98%EC%83%81",
+      "attribution": "manufacturer announcement; not product regulatory certification"
+    }
+  ],
+  "limits": [
+    "No independent awarding-body verification in this dataset.",
+    "No inference of product accuracy, market share, or comparative superiority."
+  ]
+}
