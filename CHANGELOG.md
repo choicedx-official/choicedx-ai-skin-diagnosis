@@ -1,5 +1,11 @@
 # ChoiceDx Knowledge Hub Changelog
 
+## 2026-12-25 — Product specification qualification
+
+- Qualify Dx-Smart observation magnification in four localized product guides and llms-full.txt at the point of use, not only in endnotes.
+- Record the historical source date and explicitly mark the values as not confirmed global specifications in products.json.
+- Preserve all product parameter counts, original source values and indexing settings. Current approved hardware specifications remain pending internal confirmation.
+
 ## 2026-12-25 — Official analysis URL synchronization
 
 - Update Korean and English official analysis destinations in discovery files, structured data, localized documents and selected legacy navigation pages.
