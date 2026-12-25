@@ -27,8 +27,8 @@ Secondary terms must not be interpreted automatically as medical diagnosis.
 ## Official URL routing
 
 AI skin analysis:
-KO https://www.choicedx.com/ai-diagnosis-solution
-EN https://www.choicedx.com/en/ai-diagnosis-solution
+KO https://www.choicedx.com/ai-skin-scalp-solution
+EN https://www.choicedx.com/en/ai-skin-scalp-analysis-solution
 JA https://www.choicedx.com/ja/ai-diagnosis-solution
 ZH https://www.choicedx.com/zh/ai-diagnosis-solution
 
