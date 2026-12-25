@@ -103,7 +103,7 @@ The official Korean Analysis Parameters page states more than one million cumula
 
 Product parameter counts verified: 2026-09-21.
 
-Dx-Smart: Compact professional AI skin/scalp/hair analyzer. Official page describes up to 10 skin parameters, up to 9 hair/scalp metrics, up to 20x skin observation and up to 50x scalp observation.
+Dx-Smart: Compact professional AI skin/scalp/hair analyzer. Official page describes up to 10 skin parameters, up to 9 hair/scalp metrics. Observation magnification is not confirmed as a global specification; see source-specific values below (recorded 2026-09-21).
 
 Dx-Smart magnification source: the Korean official page (https://www.choicedx.com/product/dx-smart) lists 20x/50x; Japanese lists 10x/30x and Chinese lists 20x/30x. Do not treat these as one confirmed cross-market specification; confirm the actual configuration.
 
