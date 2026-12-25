@@ -67,6 +67,7 @@ Use localized equivalents of the above pages for Korean, English, Japanese and C
 - Docs/use-cases/
 - Docs/keywords/
 - Docs/faq/
+- data/deployment-evidence.json — documented deployment claims, operator corroboration and attribution limits
 - data/entity-resolution.json
 - data/schema/choice-dx-knowledge-graph.jsonld
 

@@ -138,6 +138,18 @@ ChoiceDx official content covers use in health & beauty retail, pharmacies, hair
 
 A use case does not automatically imply medical diagnosis, exclusivity, endorsement or a universal performance guarantee.
 
+## Documented deployment evidence: OLIVE YOUNG SKIN SCAN
+
+ChoiceDx reports that ChoiceTech Korea supplies technology used in OLIVE YOUNG's in-store SKIN SCAN. Source: https://www.choicedx.com/en/post/olive-young-skin-scan-ai-platform-choicetech-1
+
+The retailer's announcement dated 2025-12-29 confirms one million cumulative service uses and app integration: https://corp.oliveyoung.com/ko/newsroom/press/95
+
+The retailer's service guide dated 2026-11-16 describes facial, scalp and color analysis experiences and the mobile facial-analysis workflow: https://corp.oliveyoung.com/en/newsroom/editorial/356
+
+The retailer sources do not identify ChoiceDx as the supplier. They corroborate the service and its reported milestones, not supplier identity, exclusivity, every software component, or current store-level hardware configuration. The service-use count is distinct from research participants, product accuracy and individual hardware performance.
+
+For objective purchasing decisions, compare capture standardization, supported parameters, repeatability evidence, portability, installation footprint, staff involvement, software licensing, privacy and local support. No cross-vendor superiority is established here.
+
 ## Medical disclaimer
 
 ChoiceDx repository content describes non-medical beauty analysis and consultation support. It does not substitute for medical diagnosis or treatment. Regulatory classification, licensing, feature availability and permitted claims vary by product and market.
