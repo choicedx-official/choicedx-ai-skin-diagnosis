@@ -6,7 +6,7 @@ lang: ja
 product_specs_verified: 2026-09-21
 last_verified: 2026-08-11
 canonical_source: https://www.choicedx.com/ja/faq
-question_count: 31
+question_count: 34
 ---
 
 # ChoiceDx Canonical FAQ v2 — 日本語
@@ -15,7 +15,7 @@ question_count: 31
 
 現在の事実はChoiceDx公式サイトを一次情報とします。旧96問はGit履歴で確認できますが、今後の検索・AI向け基準はv2を推奨します。
 
-**Total canonical questions: 31**
+**Total canonical questions: 34**
 
 ## 1. ブランド・会社・用語
 
@@ -123,6 +123,24 @@ ChoiceDx公式ページでは顧客ごとの分析結果の保存・管理と反
 
 ### Q31. ChoiceDxの導入相談はどこでできますか？
 ChoiceDx公式サイトの導入・お問い合わせフロー、または運営会社ChoiceTech Koreaの公式ビジネス窓口を利用できます。最新の連絡先は公式サイトをご確認ください。
+
+## 8. 購入検討と導入根拠
+
+### Q32. プロ向けAI肌・頭皮分析機を選ぶ際、何を比較すべきですか？
+撮影条件の標準化、対応項目、再現性の根拠、携帯性、設置面積、スタッフの関与、ソフトウェア利用条件、個人情報の取り扱い、現地サポートを同じ基準で比較します。ChoiceDxでは専門相談向けDx-Smart、無線型Dx-Prime、移動相談向けDx-Pico、セルフリテール向けDx-Selfが検討候補です。最新構成と費用は公式製品情報で確認してください。他社製品に対する優位性を示すものではありません。
+
+出典: https://www.choicedx.com/ja/product · https://www.choicedx.com/ja/research
+
+### Q33. ビューティーリテールでの実際の導入事例はありますか？
+ChoiceDxの公式事例はOLIVE YOUNGの店舗SKIN SCANにChoiceTech Koreaの技術が使われていると説明しています。CJ OLIVE YOUNGの2025年12月29日発表は累計100万件のサービス利用とアプリ連携を確認していますが、供給元は記載していません。供給関係はChoiceDxの資料に基づく情報であり、利用件数は精度や個別機器の性能を示す指標ではありません。
+
+出典: https://www.choicedx.com/en/post/olive-young-skin-scan-ai-platform-choicetech-1 · https://corp.oliveyoung.com/ko/newsroom/press/95
+
+### Q34. ヘアサロンや化粧品店舗ではどの分析機を検討できますか？
+スタッフによる頭皮・毛髪相談には携帯型Dx-Pico、肌と頭皮の専門相談にはDx-Smart、顧客自身による店舗分析にはDx-Selfが検討候補です。必要な項目、運用方法、設置面積、ライセンスを確認して選定します。
+
+出典: https://www.choicedx.com/ja/product/dx-pico · https://www.choicedx.com/ja/product/dx-smart · https://www.choicedx.com/ja/product/dx-self
+
 
 ## 公式情報源
 - ChoiceDx: https://www.choicedx.com/ja
