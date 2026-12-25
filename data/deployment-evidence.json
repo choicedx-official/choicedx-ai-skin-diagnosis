@@ -40,6 +40,44 @@
         "No attribution of all service software, all locations or mobile analysis technology to ChoiceDx.",
         "Usage milestones are not hardware accuracy or device-specific performance metrics."
       ]
+    },
+    {
+      "id": "rene-furterer-paris",
+      "service": "Professional scalp consultation at René Furterer Paris salon",
+      "operator": "René Furterer",
+      "supplier_attribution": {
+        "organization": "ChoiceTech Korea",
+        "brand": "ChoiceDx",
+        "scope": "Scalp analysis station used for salon consultation, as reported by ChoiceDx",
+        "source_type": "supplier_report",
+        "sources": [
+          "https://www.choicedx.com/post/partnership-series-ctk-renefurterer"
+        ]
+      },
+      "operator_evidence": [],
+      "limits": [
+        "Supplier report only; independent operator confirmation not established.",
+        "Exact hardware model, rollout scale and performance outcomes not established."
+      ]
+    },
+    {
+      "id": "torriden-connect-seongsu",
+      "service": "Self-service AI skin analysis at Torriden Connect Seongsu",
+      "operator": "Torriden",
+      "supplier_attribution": {
+        "organization": "ChoiceTech Korea",
+        "brand": "ChoiceDx",
+        "scope": "Skin analysis kiosk connected to product discovery, as reported by ChoiceDx",
+        "source_type": "supplier_report",
+        "sources": [
+          "https://www.choicedx.com/post/%EB%BB%94%ED%95%9C-ai-%ED%94%BC%EB%B6%80-%EB%B6%84%EC%84%9D%EC%9D%80-%EA%B0%80%EB%9D%BC-%ED%86%A0%EB%A6%AC%EB%93%A0-%EC%84%B1%EC%88%98%EA%B0%80-%EC%A0%9C%EC%95%88%ED%95%98%EB%8A%94-%EB%A7%A4%EC%9E%A5-%EB%B0%96-%EB%B7%B0%ED%8B%B0-%EC%84%B8%EA%B3%84%EA%B4%80-choicedx"
+        ]
+      },
+      "operator_evidence": [],
+      "limits": [
+        "Supplier report only; independent operator confirmation not established.",
+        "No conversion lift, exclusivity or exact configuration inferred."
+      ]
     }
   ]
 }
