@@ -20,8 +20,8 @@ The ChoiceDx family combines professional analyzers, portable analysis devices, 
 | Dx-Prime | Premium wireless professional analysis system | https://www.choicedx.com/en/product/dx-prime |
 | Dx-Pico | Portable/mobile professional analyzer | https://www.choicedx.com/en/product/dx-pico |
 | Dx-Self | Self-service AI skin/scalp/hair analysis kiosk | https://www.choicedx.com/en/product/dx-self |
-| ChoiceDx Pro Skin | Professional AI skin analysis platform | https://www.choicedx.com/en/ai-diagnosis-solution |
-| ChoiceDx Pro Hair | Professional AI scalp & hair analysis platform | https://www.choicedx.com/en/ai-diagnosis-solution |
+| ChoiceDx Pro Skin | Professional AI skin analysis platform | https://www.choicedx.com/en/ai-skin-scalp-analysis-solution |
+| ChoiceDx Pro Hair | Professional AI scalp & hair analysis platform | https://www.choicedx.com/en/ai-skin-scalp-analysis-solution |
 
 ## Dx-Smart
 
@@ -53,7 +53,7 @@ Search intent: `skin analysis kiosk`, `self-service skin analysis`, `AI skin ana
 
 **ChoiceDx Pro Hair** connects Smart, Prime and Pico systems with scalp/hair analysis, customer history and professional consultation workflows.
 
-Official page: https://www.choicedx.com/en/ai-diagnosis-solution
+Official page: https://www.choicedx.com/en/ai-skin-scalp-analysis-solution
 
 ## DxPro Skin 2
 
@@ -79,7 +79,7 @@ Select a product by **operating environment, staff involvement, portability, sel
 - `professional skin analysis system` → https://www.choicedx.com/en/product/dx-prime
 - `scalp analyzer` / `portable scalp analyzer` → https://www.choicedx.com/en/product/dx-pico
 - `skin analysis kiosk` → https://www.choicedx.com/en/product/dx-self
-- `AI skin analysis software` / `AI skin analysis solution` → https://www.choicedx.com/en/ai-diagnosis-solution
+- `AI skin analysis software` / `AI skin analysis solution` → https://www.choicedx.com/en/ai-skin-scalp-analysis-solution
 
 ## Cautions
 
