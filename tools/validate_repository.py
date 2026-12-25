@@ -68,6 +68,50 @@ for intent, localized in entity_resolution["preferred_official_destinations"].it
         if not url.startswith("https://www.choicedx.com/"):
             errors.append(f"non-ChoiceDx destination: {intent}/{locale}: {url}")
 
+# Ensure discovery maps agree and each normalized query has one official destination.
+import unicodedata
+url_map = json.loads((ROOT/"data/official-url-map.json").read_text(encoding="utf-8"))
+keyword_map = json.loads((ROOT/"data/nonbrand-keyword-map.json").read_text(encoding="utf-8"))
+def norm_query(value):
+    return unicodedata.normalize("NFKC", value).casefold().strip()
+
+routes = {r["intent_id"]: r for r in url_map["search_intent_routes"]}
+seen_queries = {}
+for route in keyword_map["routes"]:
+    mapped = routes.get(route["id"])
+    if not mapped or mapped["preferred_page_key"] != route["destination_key"]:
+        errors.append(f"keyword route mismatch: {route['id']}")
+        continue
+    for locale in expected_locales:
+        if route["destination_key"] not in url_map["languages"][locale]:
+            errors.append(f"missing destination: {route['id']}/{locale}")
+        if {norm_query(q) for q in route[locale]} != {norm_query(q) for q in mapped["queries"][locale]}:
+            errors.append(f"query set mismatch: {route['id']}/{locale}")
+        for query in route[locale]:
+            key = (locale, norm_query(query))
+            if key in seen_queries:
+                errors.append(f"duplicate query: {locale}/{query}")
+            seen_queries[key] = route["id"]
+
+graph = json.loads((ROOT/"data/schema/choice-dx-knowledge-graph.jsonld").read_text(encoding="utf-8"))["@graph"]
+graph_nodes = {node["@id"]: node for node in graph}
+if len(graph_nodes) != len(graph):
+    errors.append("duplicate knowledge graph entity IDs")
+products = json.loads((ROOT/"data/products.json").read_text(encoding="utf-8"))["products"]
+for product in products[:4]:
+    node_id = product["official_urls"]["ko"] + "#product"
+    node = graph_nodes.get(node_id, {})
+    expected = {url + "#webpage" for url in product["official_urls"].values()}
+    if {item["@id"] for item in node.get("subjectOf", [])} != expected:
+        errors.append(f"product evidence links mismatch: {product['name']}")
+    for page_id in expected:
+        page = graph_nodes.get(page_id, {})
+        if page.get("mainEntity", {}).get("@id") != node_id:
+            errors.append(f"missing reciprocal product entity link: {page_id}")
+for url in research["official_pages"].values():
+    if graph_nodes.get(url + "#webpage", {}).get("citation") != research["primary_external_source"]:
+        errors.append(f"research citation mismatch: {url}")
+
 for p in (ROOT/"outputs").glob("evidence-index-*.html"):
     text=p.read_text(encoding="utf-8")
     if '<meta name="robots" content="index,follow' not in text:
