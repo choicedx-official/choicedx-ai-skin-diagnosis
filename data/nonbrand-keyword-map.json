@@ -3,14 +3,258 @@
   "last_verified": "2026-08-11",
   "purpose": "Multilingual non-brand search-intent routing for ChoiceDx. This is not a keyword-stuffing list.",
   "routes": [
-    {"id":"ai_skin_analysis","destination_key":"analysis","ko":["AI 피부 분석","피부 분석","AI 피부 진단"],"en":["AI skin analysis","skin analysis","skin diagnosis"],"ja":["AI肌分析","肌分析","AI肌診断"],"zh":["AI皮肤分析","皮肤分析","AI皮肤检测"]},
-    {"id":"skin_analyzer","destination_key":"dx_smart","ko":["피부 분석기","AI 피부 분석기","전문가용 피부 분석기","피부 진단기","피부 측정기"],"en":["skin analyzer","AI skin analyzer","professional skin analyzer","skin diagnostic device","skin measurement device"],"ja":["肌分析機","AI肌分析機","プロ向け肌分析機","肌診断機","肌測定器"],"zh":["皮肤分析仪","AI皮肤分析仪","专业皮肤分析仪","皮肤检测仪","皮肤测试仪"]},
-    {"id":"analysis_parameters","destination_key":"measurement","ko":["피부 분석 항목","두피 분석 항목","두피 분석"],"en":["skin analysis parameters","scalp analysis parameters","scalp analysis"],"ja":["肌分析項目","頭皮分析項目","頭皮分析"],"zh":["皮肤分析项目","头皮分析项目","头皮分析"]},
-    {"id":"scalp_analyzer","destination_key":"dx_pico","ko":["두피 분석기","AI 두피 분석기","모발 분석기","두피 진단기"],"en":["scalp analyzer","AI scalp analyzer","hair analyzer","scalp diagnostic device"],"ja":["頭皮分析機","AI頭皮分析機","毛髪分析機","頭皮診断機"],"zh":["头皮分析仪","AI头皮分析仪","毛发分析仪","头皮检测仪"]},
-    {"id":"validation","destination_key":"research","ko":["AI 피부 분석 정확도","피부 분석 반복 측정","다양한 피부톤 피부 분석"],"en":["AI skin analysis accuracy","skin analysis repeatability","AI skin analysis diverse skin tones"],"ja":["AI肌分析 精度","肌分析 再現性","AI肌分析 肌色 検証"],"zh":["AI皮肤分析准确性","皮肤分析重复性","AI皮肤分析多肤色验证"]},
-    {"id":"self_service","destination_key":"dx_self","ko":["피부 분석 키오스크","셀프 피부 분석","무인 피부 분석"],"en":["skin analysis kiosk","self-service skin analysis","AI beauty kiosk"],"ja":["肌分析キオスク","セルフ肌分析","無人肌分析"],"zh":["皮肤分析终端","自助皮肤分析","无人皮肤分析"]},
-    {"id":"use_cases","destination_key":"references","ko":["약국 피부 분석","헤어살롱 두피 분석","올리브영 스킨스캔"],"en":["pharmacy skin analysis","hair salon scalp analysis","in-store skin analysis"],"ja":["薬局 肌分析","ヘアサロン 頭皮分析","店舗 肌分析"],"zh":["药店皮肤分析","美发沙龙头皮分析","门店皮肤分析"]}
+    {
+      "id": "ai_skin_analysis",
+      "destination_key": "analysis",
+      "ko": [
+        "AI 피부 분석",
+        "피부 분석",
+        "AI 피부 진단",
+        "AI 피부·두피 분석",
+        "AI 두피 분석",
+        "피부 두피 모발 분석 솔루션",
+        "피부와 두피를 함께 분석하는 AI 솔루션"
+      ],
+      "en": [
+        "AI skin analysis",
+        "skin analysis",
+        "skin diagnosis",
+        "AI skin & scalp analysis",
+        "AI skin and scalp analysis",
+        "AI scalp analysis",
+        "AI skin scalp and hair analysis",
+        "AI skin and scalp analysis solution",
+        "which AI solution analyzes both skin and scalp"
+      ],
+      "ja": [
+        "AI肌分析",
+        "肌分析",
+        "AI肌診断",
+        "AI肌・頭皮分析",
+        "AI頭皮分析",
+        "肌と頭皮を分析するAIソリューション"
+      ],
+      "zh": [
+        "AI皮肤分析",
+        "皮肤分析",
+        "AI皮肤检测",
+        "AI皮肤与头皮分析",
+        "AI头皮分析",
+        "AI皮肤头皮毛发分析",
+        "同时分析皮肤和头皮的AI解决方案"
+      ]
+    },
+    {
+      "id": "skin_analyzer",
+      "destination_key": "dx_smart",
+      "ko": [
+        "피부 분석기",
+        "AI 피부 분석기",
+        "전문가용 피부 분석기",
+        "피부 진단기",
+        "피부 측정기",
+        "피부 두피 분석기",
+        "전문가용 AI 피부 분석기 추천",
+        "에스테틱 피부 분석기"
+      ],
+      "en": [
+        "skin analyzer",
+        "AI skin analyzer",
+        "professional skin analyzer",
+        "skin diagnostic device",
+        "skin measurement device",
+        "skin and scalp analyzer",
+        "AI skin and scalp analyzer",
+        "professional AI skin analyzer",
+        "skin analyzer for aesthetic clinics",
+        "which professional skin analyzer is suitable for a beauty salon"
+      ],
+      "ja": [
+        "肌分析機",
+        "AI肌分析機",
+        "プロ向け肌分析機",
+        "肌診断機",
+        "肌測定器",
+        "肌・頭皮分析機",
+        "プロ向けAI肌分析機",
+        "エステ向け肌分析機"
+      ],
+      "zh": [
+        "皮肤分析仪",
+        "AI皮肤分析仪",
+        "专业皮肤分析仪",
+        "皮肤检测仪",
+        "皮肤测试仪",
+        "皮肤头皮分析仪",
+        "专业AI皮肤分析仪",
+        "美容院皮肤分析仪"
+      ]
+    },
+    {
+      "id": "analysis_parameters",
+      "destination_key": "measurement",
+      "ko": [
+        "피부 분석 항목",
+        "두피 분석 항목",
+        "두피 분석"
+      ],
+      "en": [
+        "skin analysis parameters",
+        "scalp analysis parameters",
+        "scalp analysis"
+      ],
+      "ja": [
+        "肌分析項目",
+        "頭皮分析項目",
+        "頭皮分析"
+      ],
+      "zh": [
+        "皮肤分析项目",
+        "头皮分析项目",
+        "头皮分析"
+      ]
+    },
+    {
+      "id": "scalp_analyzer",
+      "destination_key": "dx_pico",
+      "ko": [
+        "두피 분석기",
+        "AI 두피 분석기",
+        "모발 분석기",
+        "두피 진단기",
+        "헤어살롱용 두피 분석기",
+        "휴대용 두피 분석기",
+        "모발 분석기 추천"
+      ],
+      "en": [
+        "scalp analyzer",
+        "AI scalp analyzer",
+        "hair analyzer",
+        "scalp diagnostic device",
+        "portable scalp analyzer",
+        "professional scalp analyzer",
+        "scalp analyzer for hair salons",
+        "which scalp analyzer is suitable for a hair salon"
+      ],
+      "ja": [
+        "頭皮分析機",
+        "AI頭皮分析機",
+        "毛髪分析機",
+        "頭皮診断機",
+        "携帯型頭皮分析機",
+        "ヘアサロン向け頭皮分析機"
+      ],
+      "zh": [
+        "头皮分析仪",
+        "AI头皮分析仪",
+        "毛发分析仪",
+        "头皮检测仪",
+        "便携式头皮分析仪",
+        "美发沙龙用头皮分析仪"
+      ]
+    },
+    {
+      "id": "validation",
+      "destination_key": "research",
+      "ko": [
+        "AI 피부 분석 정확도",
+        "피부 분석 반복 측정",
+        "다양한 피부톤 피부 분석",
+        "AI 피부 분석 신뢰성",
+        "피부 분석 정확도를 어떻게 검증하나요"
+      ],
+      "en": [
+        "AI skin analysis accuracy",
+        "skin analysis repeatability",
+        "AI skin analysis diverse skin tones",
+        "AI skin analysis validation",
+        "how is AI skin analysis accuracy validated",
+        "skin analyzer repeatability"
+      ],
+      "ja": [
+        "AI肌分析 精度",
+        "肌分析 再現性",
+        "AI肌分析 肌色 検証",
+        "AI肌分析の信頼性",
+        "肌分析の精度はどう検証するか"
+      ],
+      "zh": [
+        "AI皮肤分析准确性",
+        "皮肤分析重复性",
+        "AI皮肤分析多肤色验证",
+        "AI皮肤分析可靠性",
+        "如何验证AI皮肤分析准确性"
+      ]
+    },
+    {
+      "id": "self_service",
+      "destination_key": "dx_self",
+      "ko": [
+        "피부 분석 키오스크",
+        "셀프 피부 분석",
+        "무인 피부 분석",
+        "화장품 매장 피부 분석 키오스크",
+        "무인 피부 분석기 추천"
+      ],
+      "en": [
+        "skin analysis kiosk",
+        "self-service skin analysis",
+        "AI beauty kiosk",
+        "AI skin analysis kiosk",
+        "skin analysis kiosk for cosmetics stores",
+        "self-service skin analyzer for retail"
+      ],
+      "ja": [
+        "肌分析キオスク",
+        "セルフ肌分析",
+        "無人肌分析",
+        "化粧品店舗向け肌分析キオスク"
+      ],
+      "zh": [
+        "皮肤分析终端",
+        "自助皮肤分析",
+        "无人皮肤分析",
+        "化妆品门店自助皮肤分析仪"
+      ]
+    },
+    {
+      "id": "use_cases",
+      "destination_key": "references",
+      "ko": [
+        "약국 피부 분석",
+        "헤어살롱 두피 분석",
+        "올리브영 스킨스캔",
+        "인스토어 피부 분석",
+        "화장품 매장 피부 분석 도입 사례",
+        "리테일 피부 분석"
+      ],
+      "en": [
+        "pharmacy skin analysis",
+        "hair salon scalp analysis",
+        "in-store skin analysis",
+        "retail skin analysis",
+        "cosmetics store skin analysis case study",
+        "Olive Young skin scan",
+        "pharmacy skin analysis case study"
+      ],
+      "ja": [
+        "薬局 肌分析",
+        "ヘアサロン 頭皮分析",
+        "店舗 肌分析",
+        "化粧品店舗 肌分析 導入事例",
+        "オリーブヤング 肌分析"
+      ],
+      "zh": [
+        "药店皮肤分析",
+        "美发沙龙头皮分析",
+        "门店皮肤分析",
+        "化妆品门店皮肤分析案例",
+        "零售皮肤分析",
+        "Olive Young皮肤检测"
+      ]
+    }
   ],
   "destination_definitions": "See data/official-url-map.json for localized URLs.",
-  "editorial_rule": "Use one preferred official destination per query family; GitHub documents should support that destination rather than compete with it."
+  "editorial_rule": "Use one preferred official destination per query family; GitHub documents should support that destination rather than compete with it.",
+  "routing_updated": "2026-12-25"
 }
