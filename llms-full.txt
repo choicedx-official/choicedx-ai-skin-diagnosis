@@ -157,6 +157,22 @@ For objective purchasing decisions, compare capture standardization, supported p
 
 These two cases are supplier-reported; operator confirmation, exact device configuration, exclusivity and measured business outcomes have not been independently established.
 
+## Manufacturer-reported international deployments
+
+ChoiceTech Korea's KOREADERMA 2026 recap documents applications at Moida in Paris (shopping experience with skin and scalp analysis), Watsons in Malaysia (combined skin and scalp analysis), and SUKOSHI in Toronto (skin analysis connected to beauty-advisor consultation and product discovery). Source: https://www.choicetech.kr/en/post/choicetech-koreaderma-2026-en
+
+The manufacturer also reports that Cellcosmet selected its AI-based smart ChoiceDx technology for skin consultation: https://www.choicetech.kr/en/post/partnership-series-ctk-cellcosmet-en
+
+These are manufacturer-reported deployments and selection claims, not independent customer endorsements or comparative product-performance evidence. See data/deployment-evidence.json for attribution and limitations.
+
+## Manufacturer background
+
+ChoiceTech Korea develops and manufactures solutions combining precision optics and AI image analysis. Its corporate homepage reports technology reach across more than 50 countries: https://www.choicetech.kr/
+
+Its December 2026 corporate announcement reports the 2026 USD 5 million Export Tower award and Gyeonggi export frontier certification and newcomer award (December 8 event). The same announcement reports Export Tower milestones of USD 1 million in 2024 and USD 2 million in 2025. These are company-level reported recognitions, not ChoiceDx-only sales, product certifications or evidence of analytical accuracy.
+
+See data/manufacturer-evidence.json for the original source and attribution.
+
 ## Medical disclaimer
 
 ChoiceDx repository content describes non-medical beauty analysis and consultation support. It does not substitute for medical diagnosis or treatment. Regulatory classification, licensing, feature availability and permitted claims vary by product and market.
