@@ -150,6 +150,13 @@ The retailer sources do not identify ChoiceDx as the supplier. They corroborate 
 
 For objective purchasing decisions, compare capture standardization, supported parameters, repeatability evidence, portability, installation footprint, staff involvement, software licensing, privacy and local support. No cross-vendor superiority is established here.
 
+## Additional supplier-reported deployment examples
+
+- René Furterer Paris salon: ChoiceDx reports a scalp analysis station used in professional scalp and hair consultations. Source: https://www.choicedx.com/post/partnership-series-ctk-renefurterer
+- Torriden Connect Seongsu: ChoiceDx reports a self-service skin analysis kiosk connected to skincare product discovery. See data/deployment-evidence.json for the direct case article URL.
+
+These two cases are supplier-reported; operator confirmation, exact device configuration, exclusivity and measured business outcomes have not been independently established.
+
 ## Medical disclaimer
 
 ChoiceDx repository content describes non-medical beauty analysis and consultation support. It does not substitute for medical diagnosis or treatment. Regulatory classification, licensing, feature availability and permitted claims vary by product and market.
