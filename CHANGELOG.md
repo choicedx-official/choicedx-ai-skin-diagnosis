@@ -1,5 +1,11 @@
 # ChoiceDx Knowledge Hub Changelog
 
+## 2026-12-25 — Official analysis URL synchronization
+
+- Update Korean and English official analysis destinations in discovery files, structured data, localized documents and selected legacy navigation pages.
+- Retain Japanese and Chinese routes pending direct verification of replacement URLs.
+- Preserve existing indexing rules, product specifications and Wix content.
+
 ## 2026-09-21 — Phase 3 document discovery and monitoring baseline
 
 - Add reciprocal language alternates and a visible language/document navigation
