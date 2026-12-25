@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "sources_checked": "2026-12-25",
+  "cases": [
+    {
+      "id": "olive-young-skin-scan",
+      "service": "OLIVE YOUNG SKIN SCAN",
+      "operator": "CJ Olive Young",
+      "supplier_attribution": {
+        "organization": "ChoiceTech Korea",
+        "brand": "ChoiceDx",
+        "scope": "Technology used in the in-store service, as reported by ChoiceDx",
+        "source_type": "supplier_report",
+        "sources": [
+          "https://www.choicedx.com/en/post/olive-young-skin-scan-ai-platform-choicetech-1",
+          "https://www.choicedx.com/post/olive-young-skin-scan-ai-platform-choicetech"
+        ]
+      },
+      "operator_evidence": [
+        {
+          "date": "2025-12-29",
+          "url": "https://corp.oliveyoung.com/ko/newsroom/press/95",
+          "supports": [
+            "one million cumulative service uses",
+            "app integration"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "url": "https://corp.oliveyoung.com/en/newsroom/editorial/356",
+          "supports": [
+            "facial, scalp and color analysis service categories",
+            "mobile facial analysis",
+            "in-store result history in app"
+          ]
+        }
+      ],
+      "limits": [
+        "Operator sources do not name ChoiceDx as supplier.",
+        "No attribution of all service software, all locations or mobile analysis technology to ChoiceDx.",
+        "Usage milestones are not hardware accuracy or device-specific performance metrics."
+      ]
+    }
+  ]
+}
