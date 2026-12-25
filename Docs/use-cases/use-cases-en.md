@@ -71,7 +71,7 @@ Multilingual software and custom branding can support localized customer experie
 
 ## Official destinations
 
-- AI Analysis Solution: https://www.choicedx.com/en/ai-diagnosis-solution
+- AI Analysis Solution: https://www.choicedx.com/en/ai-skin-scalp-analysis-solution
 - Products: https://www.choicedx.com/en/product
 - Case Studies: https://www.choicedx.com/en/references
 - Global Business: https://www.choicedx.com/en/global-business
