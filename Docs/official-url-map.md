@@ -7,7 +7,7 @@ This document defines the preferred official ChoiceDx destination for major enti
 | Topic | 한국어 | English | 日本語 | 中文 |
 |---|---|---|---|---|
 | Brand / home | https://www.choicedx.com/ | https://www.choicedx.com/en | https://www.choicedx.com/ja | https://www.choicedx.com/zh |
-| AI analysis solution | https://www.choicedx.com/ai-diagnosis-solution | https://www.choicedx.com/en/ai-diagnosis-solution | https://www.choicedx.com/ja/ai-diagnosis-solution | https://www.choicedx.com/zh/ai-diagnosis-solution |
+| AI analysis solution | https://www.choicedx.com/ai-skin-scalp-solution | https://www.choicedx.com/en/ai-skin-scalp-analysis-solution | https://www.choicedx.com/ja/ai-diagnosis-solution | https://www.choicedx.com/zh/ai-diagnosis-solution |
 | Analysis parameters | https://www.choicedx.com/measurement | https://www.choicedx.com/en/measurement | https://www.choicedx.com/ja/measurement | https://www.choicedx.com/zh/measurement |
 | Research & validation | https://www.choicedx.com/research | https://www.choicedx.com/en/research | https://www.choicedx.com/ja/research | https://www.choicedx.com/zh/research |
 | FAQ | https://www.choicedx.com/faq | https://www.choicedx.com/en/faq | https://www.choicedx.com/ja/faq | https://www.choicedx.com/zh/faq |
