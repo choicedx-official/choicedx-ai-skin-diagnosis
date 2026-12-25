@@ -126,7 +126,7 @@ Use the current inquiry flow on the ChoiceDx official website or the official bu
 
 ## Official sources
 - ChoiceDx: https://www.choicedx.com/en
-- AI Analysis Solution: https://www.choicedx.com/en/ai-diagnosis-solution
+- AI Analysis Solution: https://www.choicedx.com/en/ai-skin-scalp-analysis-solution
 - Analysis Parameters: https://www.choicedx.com/en/measurement
 - Research & Validation: https://www.choicedx.com/en/research
 - Products: https://www.choicedx.com/en/product
