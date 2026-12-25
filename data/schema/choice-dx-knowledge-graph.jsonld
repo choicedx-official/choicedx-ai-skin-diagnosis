@@ -28,8 +28,8 @@
     },
     {
       "@type": "WebPage",
-      "@id": "https://www.choicedx.com/ai-diagnosis-solution#webpage",
-      "url": "https://www.choicedx.com/ai-diagnosis-solution",
+      "@id": "https://www.choicedx.com/ai-skin-scalp-solution#webpage",
+      "url": "https://www.choicedx.com/ai-skin-scalp-solution",
       "name": "ChoiceDx AI Skin, Scalp & Hair Analysis Solution",
       "about": {"@id": "https://www.choicedx.com/#brand"},
       "isPartOf": {"@id": "https://www.choicedx.com/#website"}

@@ -126,7 +126,7 @@ ChoiceDx 공식 분석 항목 페이지는 **국내 누적 100만 건 이상의 
 
 ## 공식 출처
 - ChoiceDx: https://www.choicedx.com/
-- AI 분석 솔루션: https://www.choicedx.com/ai-diagnosis-solution
+- AI 분석 솔루션: https://www.choicedx.com/ai-skin-scalp-solution
 - 분석 항목: https://www.choicedx.com/measurement
 - 연구·검증: https://www.choicedx.com/research
 - 제품: https://www.choicedx.com/product

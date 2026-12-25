@@ -71,7 +71,7 @@ Dx-Smart나 Dx-Pico와 같은 휴대성 있는 장비는 팝업, 브랜드 체�
 
 ## 공식 목적지
 
-- AI 분석 솔루션: https://www.choicedx.com/ai-diagnosis-solution
+- AI 분석 솔루션: https://www.choicedx.com/ai-skin-scalp-solution
 - 제품: https://www.choicedx.com/product
 - 도입 사례: https://www.choicedx.com/references
 - 글로벌 비즈니스: https://www.choicedx.com/global-business

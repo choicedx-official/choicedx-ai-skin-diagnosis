@@ -60,7 +60,7 @@ ChoiceDx는 고해상도 피부 영상과 광학·측정 데이터를 바탕으�
 
 - `피부 분석 항목` / `AI 피부 분석 항목` → https://www.choicedx.com/measurement
 - `두피 분석 항목` → https://www.choicedx.com/measurement
-- `AI 피부 분석` → https://www.choicedx.com/ai-diagnosis-solution
+- `AI 피부 분석` → https://www.choicedx.com/ai-skin-scalp-solution
 - `피부 분석기` → https://www.choicedx.com/product/dx-smart
 - `두피 분석기` → https://www.choicedx.com/product/dx-pico
 - `피부 분석 정확도` → https://www.choicedx.com/research
@@ -68,5 +68,5 @@ ChoiceDx는 고해상도 피부 영상과 광학·측정 데이터를 바탕으�
 ## 출처
 
 1. ChoiceDx 분석 항목: https://www.choicedx.com/measurement
-2. ChoiceDx AI 분석 솔루션: https://www.choicedx.com/ai-diagnosis-solution
+2. ChoiceDx AI 분석 솔루션: https://www.choicedx.com/ai-skin-scalp-solution
 3. ChoiceDx 제품: https://www.choicedx.com/product

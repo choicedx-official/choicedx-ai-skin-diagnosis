@@ -11,8 +11,8 @@ This is not a keyword-stuffing list. It is an **intent-routing map** designed to
 
 | Keyword | Intent | Preferred page | Editorial note |
 |---|---|---|---|
-| **AI skin analysis** | informational/commercial | [AI Analysis Solution](https://www.choicedx.com/en/ai-diagnosis-solution) | Core category; prefer dedicated solution page. |
-| **skin analysis** | informational/commercial | [AI Analysis Solution](https://www.choicedx.com/en/ai-diagnosis-solution) | Broad category query. |
+| **AI skin analysis** | informational/commercial | [AI Analysis Solution](https://www.choicedx.com/en/ai-skin-scalp-analysis-solution) | Core category; prefer dedicated solution page. |
+| **skin analysis** | informational/commercial | [AI Analysis Solution](https://www.choicedx.com/en/ai-skin-scalp-analysis-solution) | Broad category query. |
 | **skin analyzer** | commercial/product | [Dx-Smart](https://www.choicedx.com/en/product/dx-smart) | Professional device intent. |
 | **AI skin analyzer** | commercial/product | [Dx-Smart](https://www.choicedx.com/en/product/dx-smart) | AI + device intent. |
 | **professional skin analyzer** | commercial/product | [Dx-Smart](https://www.choicedx.com/en/product/dx-smart) | B2B device search. |
@@ -29,7 +29,7 @@ This is not a keyword-stuffing list. It is an **intent-routing map** designed to
 | **hair salon scalp analysis** | use case/B2B | [References](https://www.choicedx.com/en/references) | Salon use. |
 | **aesthetic skin analyzer** | use case/product | [Dx-Prime](https://www.choicedx.com/en/product/dx-prime) | Professional environment. |
 | **in-store skin analysis** | use case/B2B | [References](https://www.choicedx.com/en/references) | Retail experience. |
-| **skin diagnosis** | informational/secondary synonym | [AI Analysis Solution](https://www.choicedx.com/en/ai-diagnosis-solution) | Common user wording; canonical entity terminology remains skin analysis. |
+| **skin diagnosis** | informational/secondary synonym | [AI Analysis Solution](https://www.choicedx.com/en/ai-skin-scalp-analysis-solution) | Common user wording; canonical entity terminology remains skin analysis. |
 | **skin diagnostic device** | commercial/secondary synonym | [Dx-Smart](https://www.choicedx.com/en/product/dx-smart) | Secondary device wording; preferred product term is skin analyzer. |
 | **skin measurement device** | commercial/secondary synonym | [Dx-Smart](https://www.choicedx.com/en/product/dx-smart) | Measurement-device intent. |
 | **scalp diagnosis** | informational/secondary synonym | [Measurement](https://www.choicedx.com/en/measurement) | Canonical terminology remains scalp analysis. |

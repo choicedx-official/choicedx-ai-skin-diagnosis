@@ -38,13 +38,13 @@
     {
       "name": "ChoiceDx Pro Skin",
       "type": "professional AI skin analysis platform",
-      "official_urls": {"ko":"https://www.choicedx.com/ai-diagnosis-solution","en":"https://www.choicedx.com/en/ai-diagnosis-solution","ja":"https://www.choicedx.com/ja/ai-diagnosis-solution","zh":"https://www.choicedx.com/zh/ai-diagnosis-solution"},
+      "official_urls": {"ko":"https://www.choicedx.com/ai-skin-scalp-solution","en":"https://www.choicedx.com/en/ai-skin-scalp-analysis-solution","ja":"https://www.choicedx.com/ja/ai-diagnosis-solution","zh":"https://www.choicedx.com/zh/ai-diagnosis-solution"},
       "official_page_summary": {"automatic_skin_parameters":["moisture","oil","pores","spots","wrinkles","sebum","keratin","sensitivity"],"platform_context":["professional consultation","personalized product recommendations","customer management"]}
     },
     {
       "name": "ChoiceDx Pro Hair",
       "type": "professional AI scalp and hair analysis platform",
-      "official_urls": {"ko":"https://www.choicedx.com/ai-diagnosis-solution","en":"https://www.choicedx.com/en/ai-diagnosis-solution","ja":"https://www.choicedx.com/ja/ai-diagnosis-solution","zh":"https://www.choicedx.com/zh/ai-diagnosis-solution"},
+      "official_urls": {"ko":"https://www.choicedx.com/ai-skin-scalp-solution","en":"https://www.choicedx.com/en/ai-skin-scalp-analysis-solution","ja":"https://www.choicedx.com/ja/ai-diagnosis-solution","zh":"https://www.choicedx.com/zh/ai-diagnosis-solution"},
       "official_page_summary": {"hardware_families":["Smart","Prime","Pico"],"platform_context":["scalp/hair analysis","customer history","professional consultation"]}
     },
     {

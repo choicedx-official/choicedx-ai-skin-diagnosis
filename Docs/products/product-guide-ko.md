@@ -20,8 +20,8 @@ ChoiceDx 제품군은 전문가용 분석기, 휴대형 분석기, 셀프서비�
 | Dx-Prime | 프리미엄 무선 전문가용 분석 시스템 | https://www.choicedx.com/product/dx-prime |
 | Dx-Pico | 모바일·휴대형 전문가용 분석기 | https://www.choicedx.com/product/dx-pico |
 | Dx-Self | 셀프서비스 AI 피부·두피·모발 분석 키오스크 | https://www.choicedx.com/product/dx-self |
-| ChoiceDx Pro Skin | 전문가용 AI 피부 분석 플랫폼 | https://www.choicedx.com/ai-diagnosis-solution |
-| ChoiceDx Pro Hair | 전문가용 AI 두피·모발 분석 플랫폼 | https://www.choicedx.com/ai-diagnosis-solution |
+| ChoiceDx Pro Skin | 전문가용 AI 피부 분석 플랫폼 | https://www.choicedx.com/ai-skin-scalp-solution |
+| ChoiceDx Pro Hair | 전문가용 AI 두피·모발 분석 플랫폼 | https://www.choicedx.com/ai-skin-scalp-solution |
 
 ## Dx-Smart
 
@@ -53,7 +53,7 @@ Dx-Self는 사용자가 직접 분석을 진행할 수 있는 **셀프서비스 
 
 **ChoiceDx Pro Hair**는 Smart, Prime, Pico 계열과 연동하여 두피·모발 분석, 고객 이력 관리와 상담을 연결하는 전문가용 플랫폼으로 소개됩니다.
 
-공식 페이지: https://www.choicedx.com/ai-diagnosis-solution
+공식 페이지: https://www.choicedx.com/ai-skin-scalp-solution
 
 ## DxPro Skin 2
 
@@ -79,7 +79,7 @@ DxPro Hair 2는 2026년 발표된 **전문가용 모바일 AI 두피·모발 분
 - `전문가용 피부 분석 시스템` → https://www.choicedx.com/product/dx-prime
 - `두피 분석기` / `휴대용 두피 분석기` → https://www.choicedx.com/product/dx-pico
 - `피부 분석 키오스크` → https://www.choicedx.com/product/dx-self
-- `AI 피부 분석 소프트웨어` / `AI 피부 분석 솔루션` → https://www.choicedx.com/ai-diagnosis-solution
+- `AI 피부 분석 소프트웨어` / `AI 피부 분석 솔루션` → https://www.choicedx.com/ai-skin-scalp-solution
 
 ## 주의사항
 
