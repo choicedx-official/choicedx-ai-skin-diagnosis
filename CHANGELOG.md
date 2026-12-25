@@ -1,5 +1,10 @@
 # ChoiceDx Knowledge Hub Changelog
 
+## 2026-12-25 — Additional deployment evidence
+
+- Add supplier-reported René Furterer Paris and Torriden Connect Seongsu cases with direct source URLs and explicit independent-verification limitations.
+- Expose the cases in llms-full.txt without inferring device model, exclusivity or commercial outcomes.
+
 ## 2026-12-25 — Product specification qualification
 
 - Qualify Dx-Smart observation magnification in four localized product guides and llms-full.txt at the point of use, not only in endnotes.
