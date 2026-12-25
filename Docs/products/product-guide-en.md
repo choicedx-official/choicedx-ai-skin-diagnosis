@@ -25,7 +25,7 @@ The ChoiceDx family combines professional analyzers, portable analysis devices, 
 
 ## Dx-Smart
 
-Dx-Smart is positioned as a **compact professional analyzer** designed for mobility and one-hand operation. The official page describes configurations with up to 10 skin parameters and up to 9 hair/scalp metrics, plus observation ranges up to 20× for skin and 50× for scalp. Typical contexts include pop-ups, salons, spas, clinics and brand consultation.
+Dx-Smart is positioned as a **compact professional analyzer** designed for mobility and one-hand operation. The official page describes configurations with up to 10 skin parameters and up to 9 hair/scalp metrics, with observation magnification requiring confirmation for the actual market configuration. The Korean source recorded on 2026-09-21 lists 20× skin and 50× scalp; other localized sources differ. Typical contexts include pop-ups, salons, spas, clinics and brand consultation.
 
 Search intent: `skin analyzer`, `AI skin analyzer`, `professional skin analyzer`, `skin and scalp analyzer`.
 
